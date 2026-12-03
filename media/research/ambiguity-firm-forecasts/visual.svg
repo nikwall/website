@@ -1,18 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" class="vis" viewBox="0 0 1000 400" role="img" aria-label="Ambiguity changes the form of a forecast: pessimism lowers it, risk widens it, and under ambiguity firms keep the old number and leave the shock out. Schematic." font-family="Roboto, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
-  <defs>
-    <pattern id="amb-hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
-      <rect width="9" height="9" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="9" stroke="#d79ba5" stroke-width="4.5"/>
-    </pattern>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" class="vis" viewBox="0 0 1000 400" role="img" aria-label="Do firms plan for the worst? Schematic of the hypothesis: after a shock that is good news on average, a firm that cannot put probabilities on it invests as if the worst case were certain, below what it expects, and catches up later. Schematic, not data." font-family="Roboto, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
   <rect width="1000" height="400" fill="#f1f5f0"/>
-  <text x="48" y="104" font-size="46" font-weight="300" fill="#135b49">Ambiguity changes</text>
-  <text x="48" y="158" font-size="46" font-weight="300" fill="#135b49">the form of</text>
-  <text x="48" y="212" font-size="46" font-weight="300" fill="#135b49">a forecast.</text>
-  <text x="48" y="261" font-size="19" font-weight="300" fill="#2f3639">Pessimism lowers a forecast, risk widens it.</text>
-  <text x="48" y="288" font-size="19" font-weight="300" fill="#2f3639">Under ambiguity, firms leave the shock out,</text>
-  <text x="48" y="315" font-size="19" font-weight="300" fill="#2f3639">for winners and losers alike.</text>
-  <text x="48" y="352" font-size="15" font-weight="300" fill="#5b6366">Schematic, illustrative numbers.</text>
+  <text x="48" y="112" font-size="46" font-weight="300" fill="#135b49">Do firms plan</text>
+  <text x="48" y="166" font-size="46" font-weight="300" fill="#135b49">for the worst?</text>
+  <text x="48" y="228" font-size="19" font-weight="300" fill="#2f3639">When a shock cannot be put in numbers,</text>
+  <text x="48" y="255" font-size="19" font-weight="300" fill="#2f3639">do firms invest as if the worst case were</text>
+  <text x="48" y="282" font-size="19" font-weight="300" fill="#2f3639">certain, even firms that stand to gain?</text>
+  <text x="48" y="340" font-size="15" font-weight="300" fill="#5b6366">Schematic, not data. Project in preparation.</text>
 
-  <text x="598" y="66" font-size="15" font-weight="500" fill="#5b6366" letter-spacing="1.5">THE FORECAST AFTER A SHOCK</text>
-  <text x="598" y="118" font-size="16" font-weight="400" fill="#5b6366" text-anchor="end">before</text><text x="598" y="178" font-size="16" font-weight="400" fill="#5b6366" text-anchor="end">pessimism</text><text x="598" y="238" font-size="16" font-weight="400" fill="#5b6366" text-anchor="end">risk</text><text x="598" y="298" font-size="16" font-weight="500" fill="#bb2649" text-anchor="end">ambiguity</text><rect x="762" y="96" width="60" height="32" rx="4" fill="none" stroke="#7d868a" stroke-width="2" stroke-dasharray="6 5"/><rect x="672" y="156" width="60" height="32" rx="4" fill="#135b49"/><rect x="642" y="216" width="150" height="32" rx="4" fill="#9dc09f"/><rect x="762" y="276" width="60" height="32" rx="4" fill="#135b49"/><rect x="834" y="276" width="84" height="32" rx="4" fill="url(#amb-hatch)" stroke="#bb2649" stroke-width="2"/><text x="876" y="332" font-size="15" font-weight="500" fill="#bb2649" text-anchor="middle">shock left out</text>
+  <text x="500" y="66" font-size="15" font-weight="500" fill="#5b6366" letter-spacing="1.5">A FIRM THAT GAINS FROM THE SHOCK</text>
+  <line x1="500" y1="330" x2="960" y2="330" stroke="#c9d1cb" stroke-width="1.5"/>
+  <line x1="620" y1="92" x2="620" y2="330" stroke="#9ba0a5" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <text x="620" y="356" font-size="15" font-weight="400" fill="#5b6366" text-anchor="middle">shock</text>
+  <text x="500" y="356" font-size="15" font-weight="400" fill="#5b6366">before</text>
+  <text x="960" y="356" font-size="15" font-weight="400" fill="#5b6366" text-anchor="end">later</text>
+  <text x="504" y="208" font-size="15" font-weight="400" fill="#5b6366">investment</text>
+  <path d="M620,220 L960,140 L960,168 L860,252 L700,272 Z" fill="#bb2649" fill-opacity="0.12"/>
+  <line x1="500" y1="220" x2="620" y2="220" stroke="#2f3639" stroke-width="3.5"/>
+  <line x1="620" y1="220" x2="960" y2="140" stroke="#9dc09f" stroke-width="4.5"/>
+  <polyline points="620,220 700,272 860,252 960,168" fill="none" stroke="#bb2649" stroke-width="4.5" stroke-linejoin="round"/>
+  <text x="956" y="124" font-size="15" font-weight="500" fill="#135b49" text-anchor="end">what it expects</text>
+  <text x="772" y="232" font-size="16" font-weight="500" fill="#bb2649" text-anchor="middle">cost of not knowing?</text>
+  <text x="704" y="300" font-size="15" font-weight="400" fill="#bb2649">as if the worst case were certain</text>
 </svg>
